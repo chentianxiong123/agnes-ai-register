@@ -1,0 +1,8 @@
+accounts.json
+keys.txt
+accounts_backup.json
+*.db
+__pycache__/
+*.pyc
+.DS_Store
+MobileFile/
